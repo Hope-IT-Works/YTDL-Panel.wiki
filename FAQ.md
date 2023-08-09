@@ -6,7 +6,7 @@ The function is_validURL (YTDL-Panel API) checks whether a given UTF-8 string is
 
 ***
 1. **Protocol Validation:**
-* The URL must begin with either "http://" or "https://://" to be considered valid.
+* The URL must begin with either `http://` or `https://` to be considered valid.
 
 2. **Hostname or IP:**
 * The function verifies the validity of the hostname or IP address part of the URL. It allows alphanumeric characters, hyphens, dots, underscores, tildes, percent signs, dollar signs, ampersands, single quotes, parentheses, plus signs, commas, semicolons, equals signs, colons, and slashes. The hostname or IP is mandatory for a valid URL.
